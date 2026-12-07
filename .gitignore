@@ -1,0 +1,28 @@
+# Dados gerados pelo Ateliê de Colorir
+data/books/*
+data/jobs/*
+data/tmp/*
+!data/books/.gitkeep
+!data/jobs/.gitkeep
+!data/tmp/.gitkeep
+data/settings.json
+data/diagnostics.json
+data/app.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+
+# Sistema
+Thumbs.db
+.DS_Store

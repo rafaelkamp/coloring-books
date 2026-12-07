@@ -1,0 +1,34 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        maven {
+            url = uri("https://maven.aliyun.com/repository/google")
+            content {
+                includeGroupByRegex "com\\.android.*"
+                includeGroupByRegex "com\\.google\\.android.*"
+                includeGroupByRegex "androidx\\..*"
+                includeGroupByRegex "com\\.google\\.testing\\.platform.*"
+            }
+        }
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenCentral()
+        maven {
+            url = uri("https://maven.aliyun.com/repository/google")
+            content {
+                includeGroupByRegex "com\\.android.*"
+                includeGroupByRegex "com\\.google\\.android.*"
+                includeGroupByRegex "androidx\\..*"
+                includeGroupByRegex "com\\.google\\.testing\\.platform.*"
+            }
+        }
+    }
+}
+
+rootProject.name = "AtelieDeColorir"
+include(":app")
